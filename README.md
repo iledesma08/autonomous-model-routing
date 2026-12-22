@@ -1,3 +1,5 @@
+> **Moved:** This skill now lives in [iledesma08/istack](https://github.com/iledesma08/istack/tree/main/skills/autonomous-model-routing). Install it with `npx skills add iledesma08/istack --skill autonomous-model-routing`.
+
 # autonomous-model-routing
 
 An agent skill for [T3 Code](https://github.com/pingdotgg/t3code). It tells the main agent how to choose a model for each kind of task (architecture, debugging, implementation, tests, review, scouting, docs, DevOps, video), what to fall back to when a quota runs out, and what to put in the worker's brief.
